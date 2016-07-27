@@ -6,7 +6,7 @@ There is one and only strict term: your pool must have donations enabled.
 
 Only ETH and ETC pools are belong here.
 
-Request must consist of pool name, fee percent, admin contact details, location of the mining endpoints and `etherbase`.
+Request must consist of pool URL, fee percent, admin contact details and location of the mining endpoints.
 
 ### ETH pools
 
