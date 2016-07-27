@@ -6,4 +6,17 @@ There is one and only strict term: your pool must have donations enabled.
 
 Only ETH and ETC pools are belong here.
 
-Request must consist of short pool description, admin contact details, fee percent and location of the mining endpoints and `etherbase`.
+Request must consist of pool name, fee percent, admin contact details, location of the mining endpoints and `etherbase`.
+
+### ETH pools
+
+| URL                   | Location | Fee | Contacts |
+| --------------------- | -------- | --- | -------- |
+| http://eth.poolto.be  | EU       | 0.5 | PCFIL    |
+
+
+### ETC pools
+
+| URL                   | Location | Fee | Contacts |
+| --------------------- | -------- | --- | -------- |
+| http://etc.poolto.be  | EU       | 0.5 | PCFIL    |
