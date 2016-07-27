@@ -17,6 +17,7 @@ Request must consist of pool name, fee percent, admin contact details, location 
 
 ### ETC pools
 
-| URL                   | Location | Fee | Contacts |
-| --------------------- | -------- | --- | -------- |
-| http://etc.poolto.be  | EU       | 0.5 | PCFIL    |
+| URL                   | Location | Fee | Contacts      |
+| --------------------- | -------- | --- | ------------- |
+| http://etc.poolto.be  | EU       | 0.5 | PCFIL         |
+| http://etcpool.io     | UK       | 0.9 | @FelixWeis    |
