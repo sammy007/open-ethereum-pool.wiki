@@ -28,7 +28,7 @@ connect = 127.0.0.1:6379
 
 ```
 cert = /etc/stunnel/private.pem
-pid = /var/run/stunnel4/monero-client.pid
+pid = /var/run/stunnel4/redis-client.pid
 output = /var/log/stunnel4/stunnel.log
 client = yes
 
