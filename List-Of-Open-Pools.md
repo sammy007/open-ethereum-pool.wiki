@@ -21,6 +21,6 @@ Request must consist of pool URL, fee percent, admin contact details and locatio
 | --------------------- | -------- | --- | ------------- |
 | http://etc.poolto.be  | EU       | 0.5 | PCFIL         |
 | http://etcpool.io     | UK       | 0.9 | @FelixWeis    |
-
+| http://etc.digger.ws  | FR       | 1.0 | @HelixiR      |
 
 PS: Please don't blackmail me if one of the listed pools didn't pay and ran. Thanks.
