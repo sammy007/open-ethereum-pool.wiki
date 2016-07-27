@@ -37,6 +37,8 @@ connect = ext-ip:ext-port
 accept = 127.0.0.1:6379
 ```
 
+#### Pool config
+
 ```
   "redis": {
     "endpoint": "127.0.0.1:6379",
@@ -46,4 +48,4 @@ accept = 127.0.0.1:6379
   },
 ```
 
-This way your redis server is remote, but your pool node on remote node will connect to local `stunnel` socket. Add password for additional safety.
+This way your redis server is remote and central point for all of your mining nodes, but your pool node on remote node will connect to local `stunnel` socket. Add password for additional safety.
