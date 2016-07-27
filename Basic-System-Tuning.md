@@ -1,5 +1,3 @@
-# Basic System Parameters For Better Performance
-
 ## Increase "Open Files Limit"
 
 If you see something like this in log files when you go big:
