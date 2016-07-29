@@ -25,5 +25,6 @@ Request must consist of pool URL, fee percent, admin contact details and locatio
 | http://pool.ethereumclassic.com | US       | 0.9 | @eug13768              |
 | http://ethteam.com              | DE       | 1.0 | @daboehla (reddit)     |
 | http://ethc.epool.io            | EU, US   | 0.9 | @etherninja            |
+| ethc.coin-miners.info           | EU, US   | 1.0 | @scorpio18             |
 
 PS: Please don't blackmail me if one of the listed pools didn't pay and ran. Thanks.
