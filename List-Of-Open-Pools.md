@@ -13,7 +13,7 @@ Request must consist of pool URL, fee percent, admin contact details and locatio
 | URL                   | Location | Fee | Contacts |
 | --------------------- | -------- | --- | -------- |
 | http://eth.poolto.be  | EU       | 0.5 | PCFIL    |
-
+| http://digger.ws      | FR       | 1.0 | @HelixiR |
 
 ### ETC pools
 
