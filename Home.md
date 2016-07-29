@@ -22,4 +22,4 @@ What is `extradata`?
 --extradata Block extra data set by the miner (default = client version)
 ```
 
-This is just a string you wrap in every block mined, it does not affect your efficiency or profit, but worth a lot for a project future. This makes sense only for `ETH` Thanks.
+This is just a string you wrap in every block mined, it does not affect your efficiency or profit, but worth a lot for a project future. This makes sense only for `ETH`. Thanks.
