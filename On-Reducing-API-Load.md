@@ -1,4 +1,4 @@
-### How To Reduce API/Redis Load
+### How To Reduce API Load
 
 If you have a lot of miners and redis load is high, you can move web and API to a different server:
 
