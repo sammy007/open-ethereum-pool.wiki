@@ -24,6 +24,7 @@ Request must consist of pool URL, fee percent, admin contact details and locatio
 | http://etc.digger.ws            | FR       | 1.0 | @HelixiR               |
 | http://pool.ethereumclassic.com | US       | 0.9 | @eug13768              |
 | http://ethteam.com              | DE       | 1.0 | @daboehla (reddit)     |
+| http://ethc.epool.io            | EU, US   | 0.9 | @etherninja     
 | http://ethclassic.tk            | DE       | 0.5 | @alelosbrigia          |
 
 PS: Please don't blackmail me if one of the listed pools didn't pay and ran. Thanks.
