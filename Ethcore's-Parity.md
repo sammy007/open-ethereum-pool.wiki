@@ -7,7 +7,7 @@ Update: with latest `master` of parity feel free to use `parity` branch of pool 
 Make sure you run:
 
 ```
-parity --pruning fast --no-daps --no-signer --unlock "0x0123..." --password ~/pass.txt
+parity --pruning fast --no-dapps --no-signer --unlock "0x0123..." --password ~/pass.txt
 ```
 
 You account password required to unlock it must be in `~/pass.txt`. The `--no-signer` option is mandatory especially if you use same node for mining.
