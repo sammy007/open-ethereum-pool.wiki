@@ -14,6 +14,10 @@ You can add it permanently to your geth startup script followed by geth restart:
 geth --extradata "OpenEthereumPool/WHATEVER" [other params...]
 ```
 
+```
+parity --extra-data "OpenEthereumPool/WHATEVER" [other params...]
+```
+
 **Make sure that string does not exceed 32 ASCII chars.**
 
 What is `extradata`?
