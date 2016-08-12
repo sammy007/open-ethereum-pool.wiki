@@ -1,6 +1,6 @@
 ### Using Parity
 
-Only parity 1.3+ supported.
+Only version [1.3](https://github.com/ethcore/parity/releases/tag/v1.3.0) supported (`beta` branch).
 
 Make sure you run:
 
