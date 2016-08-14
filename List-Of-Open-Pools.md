@@ -10,10 +10,11 @@ Request must consist of pool URL, fee percent, admin contact details and locatio
 
 ### ETH pools
 
-| URL                   | Location | Fee | Contacts |
-| --------------------- | -------- | --- | -------- |
-| http://eth.poolto.be  | EU       | 0.5 | PCFIL    |
-| http://digger.ws      | FR       | 1.0 | @HelixiR |
+| URL                    | Location | Fee | Contacts                |
+| ---------------------- | -------- | --- | ----------------------- |
+| http://eth.poolto.be   | EU       | 0.5 | PCFIL                   |
+| http://digger.ws       | FR       | 1.0 | @HelixiR                |
+| http://myetherpool.org | US       | 1.0 | support@myetherpool.org |
 
 ### ETC pools
 
