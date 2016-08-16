@@ -10,12 +10,13 @@ Request must consist of pool URL, fee percent, admin contact details and locatio
 
 ### ETH pools
 
-| URL                    | Location | Fee | Contacts                |
-| ---------------------- | -------- | --- | ----------------------- |
-| http://eth.poolto.be   | EU       | 0.5 | PCFIL                   |
-| http://digger.ws       | FR       | 1.0 | @HelixiR                |
-| http://myetherpool.org | US       | 1.0 | support@myetherpool.org |
-| http://hakopool.com    | TR       | 0.1 | @lodos2005              |
+| URL                     | Location | Fee | Contacts                 |
+| ----------------------- | -------- | --- | ------------------------ |
+| http://eth.poolto.be    | EU       | 0.5 | PCFIL                    |
+| http://digger.ws        | FR       | 1.0 | @HelixiR                 |
+| http://myetherpool.org  | US       | 1.0 | support@myetherpool.org  |
+| http://hakopool.com     | TR       | 0.1 | @lodos2005               |
+| http://eth.trustfarm.io | KR       | 0.2 | trustfarm.info@gmail.com |
 
 ### ETC pools
 
@@ -29,5 +30,6 @@ Request must consist of pool URL, fee percent, admin contact details and locatio
 | http://ethc.epool.io            | EU, US   | 0.9 | @etherninja            |
 | http://ethclassic.tk            | DE       | 0.5 | @alelosbrigia          |
 | http://etc.mole-pool.net        | RU       | 1.0 | mole-pool@mail.ru      |
+| http://etc.trustfarm.io         | KR       | 0.2 | trustfarm.info@gmail.com |
 
 PS: Please don't blackmail me if one of the listed pools didn't pay and ran. Thanks.
