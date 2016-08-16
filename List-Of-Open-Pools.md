@@ -15,6 +15,7 @@ Request must consist of pool URL, fee percent, admin contact details and locatio
 | http://eth.poolto.be   | EU       | 0.5 | PCFIL                   |
 | http://digger.ws       | FR       | 1.0 | @HelixiR                |
 | http://myetherpool.org | US       | 1.0 | support@myetherpool.org |
+| http://hakopool.com    | TR       | 0.1 | @lodos2005              |
 
 ### ETC pools
 
