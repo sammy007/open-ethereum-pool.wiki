@@ -24,7 +24,6 @@ Request must consist of pool URL, fee percent, admin contact details and locatio
 | ------------------------------- | -------- | --- | ---------------------- |
 | http://etc.poolto.be            | EU       | 0.5 | PCFIL                  |
 | http://etcpool.io               | UK       | 0.9 | @FelixWeis             |
-| http://etc.digger.ws            | FR       | 1.0 | @HelixiR               |
 | http://pool.ethereumclassic.com | US       | 0.9 | @eug13768              |
 | http://ethteam.com              | DE       | 1.0 | @daboehla (reddit)     |
 | http://ethc.epool.io            | EU, US   | 0.9 | @etherninja            |
