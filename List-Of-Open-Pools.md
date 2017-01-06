@@ -20,13 +20,14 @@ Request must consist of pool URL, fee percent, admin contact details and locatio
 
 ### ETC pools
 
-| URL                             | Location | Fee | Contacts               |
-| ------------------------------- | -------- | --- | ---------------------- |
-| http://etc.poolto.be            | EU       | 0.5 | PCFIL                  |
-| http://etcpool.io               | UK       | 0.9 | @FelixWeis             |
-| http://ethteam.com              | DE       | 1.0 | @daboehla (reddit)     |
-| http://ethclassic.tk            | DE       | 0.5 | @alelosbrigia          |
-| http://etc.mole-pool.net        | RU       | 1.0 | mole-pool@mail.ru      |
-| http://etc.trustfarm.io         | KR       | 0.2 | trustfarm.info@gmail.com |
+| URL                             | Location | Fee  | Contacts                 |
+| ------------------------------- | -------- | ---- | ------------------------ |
+| http://etc.poolto.be            | EU       | 0.5  | PCFIL                    |
+| http://etcpool.io               | UK       | 0.9  | @FelixWeis               |
+| http://ethteam.com              | DE       | 1.0  | @daboehla (reddit)       |
+| http://ethclassic.tk            | DE       | 0.5  | @alelosbrigia            |
+| http://etc.mole-pool.net        | RU       | 1.0  | mole-pool@mail.ru        |
+| http://etc.trustfarm.io         | KR       | 0.2  | trustfarm.info@gmail.com |
+| http://pool.sexy                | DE       | 0.25 |  info@pool.sexy          |
 
 PS: Please don't blackmail me if one of the listed pools didn't pay and ran. Thanks.
